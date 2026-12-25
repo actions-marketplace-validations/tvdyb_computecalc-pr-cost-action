@@ -1,5 +1,5 @@
 name: "ComputeCalc PR Infra & LLM Cost Estimator"
-description: "Scans PR diffs for GPU SKUs, cloud instances, and LLM model strings and comments an instant cost breakdown powered by computecalc.dev."
+description: "Comments live GPU, LLM API, and cloud cost estimates on PRs using computecalc.dev."
 author: "ComputeCalc"
 inputs:
   github-token:
